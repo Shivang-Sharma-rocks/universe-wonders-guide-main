@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 100% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 100% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 100% 10%;
+
+    --primary: 213 100% 12%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 70% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 43 100% 50%;
+    --accent-foreground: 213 100% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 30% 85%;
+    --input: 213 30% 85%;
+    --ring: 213 100% 50%;
+
+    --radius: 0.5rem;
+
+    /* Cosmic theme colors */
+    --space-dark: 213 100% 8%;
+    --space-blue: 213 100% 15%;
+    --cosmic-purple: 265 70% 25%;
+    --nebula-pink: 320 80% 50%;
+    --solar-gold: 43 100% 50%;
+    --starlight: 0 0% 100%;
+    
+    /* Gradients */
+    --gradient-cosmic: linear-gradient(135deg, hsl(213 100% 12%), hsl(265 70% 25%));
+    --gradient-nebula: linear-gradient(180deg, hsl(213 100% 8%), hsl(213 100% 15%));
+  }
+
+  .dark {
+    --background: 213 100% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 213 100% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 213 100% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 213 100% 50%;
+    --primary-foreground: 213 100% 12%;
+
+    --secondary: 213 70% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 213 30% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 43 100% 50%;
+    --accent-foreground: 213 100% 12%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 213 30% 25%;
+    --input: 213 30% 25%;
+    --ring: 213 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
